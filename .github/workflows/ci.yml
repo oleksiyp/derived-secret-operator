@@ -39,7 +39,7 @@ jobs:
           files: ./coverage.out
 
       - name: Security scan
-        uses: securego/gosec@v2.22.10
+        uses: securego/gosec@v2.22.11
         with:
           args: ./...
 
