@@ -91,7 +91,7 @@ spec:
   keys:
     DATABASE_PASSWORD:
       type: password
-      masterPassword: my-app
+      masterPassword: my-app # optional
     ENCRYPTION_KEY:
       type: encryption-key
       masterPassword: my-app
