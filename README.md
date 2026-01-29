@@ -57,7 +57,7 @@ repositories: []
 releases:
   - name: derived-secret-operator
     chart: oci://ghcr.io/oleksiyp/charts/derived-secret-operator
-    version: 0.1.0
+    version: 0.1.6
     namespace: derived-secret-operator-system
     createNamespace: true
 ```
@@ -91,7 +91,7 @@ spec:
   keys:
     DATABASE_PASSWORD:
       type: password
-      masterPassword: my-app
+      masterPassword: my-app # optional
     ENCRYPTION_KEY:
       type: encryption-key
       masterPassword: my-app
